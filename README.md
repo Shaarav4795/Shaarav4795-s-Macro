@@ -16,7 +16,7 @@ data from `PCB/PCB.net`
 
 ### PCB (no silkscreen)
 
-![PCB layout](Images/PCB%20no%20silkscreen.png)
+![PCB layout](Images/PCB.png)
 
 ### Case assembly
 
